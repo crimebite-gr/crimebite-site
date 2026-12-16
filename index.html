@@ -1814,6 +1814,12 @@ html{scroll-padding-top:80px}
 .hero{isolation:isolate;min-height:100svh;padding:72px 18px 48px;background:radial-gradient(ellipse at 50% 35%,#070607 16%,#100709 52%,transparent 86%),linear-gradient(90deg,#130306,#410913 5%,#1e060a 17%,#0b0707 40%,#0b0707 60%,#1e060a 83%,#410913 95%,#130306)}
 .hero:before{background:linear-gradient(transparent 62%,#060505 100%);box-shadow:inset 0 0 65px #0006}
 .silk{position:absolute;top:50px;left:0;width:min(26%,410px);pointer-events:none;mask-image:linear-gradient(black 74%,transparent)}
+@media(min-width:701px){
+  .hero .silk{max-width:40svh}
+  .hero .greeting{max-width:32svh}
+  .hero .west{top:min(40vw,615px,65svh)}
+  .hero .east{top:min(35vw,545px,57svh)}
+}
 .silk:last-of-type{transform:scaleX(-1);left:auto;right:0}
 .hero .content{animation:none;mix-blend-mode:screen}
 .hero .logo{width:clamp(182px,28vh,268px);mask-image:radial-gradient(ellipse 66% 58%,black 60%,transparent 95%);animation:none}
