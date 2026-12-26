@@ -12,8 +12,28 @@ main{min-height:72vh;display:grid;place-items:center;padding:72px 20px 90px;text
 main{gap:36px}.fast-track{max-width:950px}.fast-track h1{font-size:clamp(28px,5vw,47px)}.fast-track [hidden]{display:none}.fast-track .contest-rules{font-size:17px;color:#e8dbca}.fast-track .contest-actions{margin-top:24px}.fast-track .contest-image{max-width:420px}.fast-track .secondary{line-height:1.55}.fast-track .stamp{margin:14px 0 25px}</style></head><body>
 <nav aria-label="Κύρια πλοήγηση"><a class="brand" href="index.html">CRIME BITE</a><div class="navlinks"><a href="index.html">Αρχική</a><a href="private-events.html">Ιδιωτικές βραδιές</a><a href="contests.html" aria-current="page">Διαγωνισμοί &amp; Προσφορές</a></div></nav>
 <main>
+<section class="panel" id="case-0001" aria-labelledby="case-0001-title">
+<div class="eyebrow">CRIME BITE · ΚΗΦΙΣΙΑ · 01.01.2027</div>
+<div style="color:#e1bd89;font:clamp(64px,12vw,110px)/1.1 Georgia,serif;margin:22px auto 12px;font-variant-numeric:tabular-nums">00:01</div>
+<h2 id="case-0001-title">Το πρώτο έγκλημα της χρονιάς</h2>
+<p>Τέσσερα ποτήρια στο τραπέζι.<br>Τρεις φωνές μετρούν αντίστροφα.<br>Ποιος λείπει;</p>
+<p class="secondary">Δωρεάν διαδικτυακό παιχνίδι μυστηρίου<br>Διεκδίκησε μία διπλή πρόσκληση για τον «Μαύρο Καθρέφτη» στις 26 Ιανουαρίου.</p>
+<p id="case-time">Η έρευνα ανοίγει την 1η Ιανουαρίου στις 00:01, ώρα Ελλάδας.</p>
+<a class="btn" id="case-link" href="/0001/">Δες την αντίστροφη μέτρηση</a>
+</section>
+<script>
+(()=>{
+const start=Date.parse('2027-01-01T00:01:00+02:00'),end=Date.parse('2027-01-08T00:00:00+02:00');
+function refresh(){
+const now=Date.now(),link=document.getElementById('case-link');
+if(now>=end){document.getElementById('case-0001').hidden=true;return}
+if(now>=start){link.textContent='Άνοιξε τον φάκελο';document.getElementById('case-time').textContent='Συμμετοχές έως 7 Ιανουαρίου στις 23:59, ώρα Ελλάδας.'}
+setTimeout(refresh,Math.min(86400000,(now<start?start:end)-now+50))
+}refresh()
+})();
+</script>
   <section class="panel fast-track" id="fast-track" aria-labelledby="fast-title">
-    <div class="eyebrow">CRIME BITE · ΝΕΟΣ ΔΙΑΓΩΝΙΣΜΟΣ</div>
+    <div class="eyebrow">CRIME BITE · ΑΡΧΕΙΟ ΔΙΑΓΩΝΙΣΜΩΝ</div>
     <div class="stamp" id="fast-status">ΣΥΝΤΟΜΑ</div>
     <div class="giveaway-grid">
       <img class="contest-image" src="https://img.mailinblue.com/12038824/images/content_library/original/6b0e923522d5602419595199.png" width="1122" height="1402" alt="Fast Track Giveaway του CRIME BITE: διπλή πρόσκληση αξίας 90 €, 2–4 Δεκεμβρίου, για την παράσταση 6/12">
