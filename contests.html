@@ -9,7 +9,25 @@ main{min-height:72vh;display:grid;place-items:center;padding:72px 20px 90px;text
 .eyebrow{font:11px Arial,sans-serif;letter-spacing:.36em;color:#bb9874;text-transform:uppercase}.stamp{display:inline-block;border:1px solid #853d3b;color:#c87c72;padding:9px 18px;letter-spacing:.22em;font:11px Arial,sans-serif;transform:rotate(-5deg);margin:30px 0}h1{font-size:clamp(33px,6vw,64px);line-height:1.1;font-weight:normal;margin:18px 0 10px}h2{font:12px Arial,sans-serif;letter-spacing:.26em;color:#bd9874;margin:18px 0 30px}.line{width:65px;height:1px;background:#9e7655;margin:30px auto}p{font-size:clamp(17px,2.2vw,21px);line-height:1.85;color:#d6c8b9;max-width:590px;margin:0 auto 28px}.btn{display:inline-block;padding:16px 28px;border:1px solid #b18c64;color:#f3e6d2;text-decoration:none;letter-spacing:.12em;font:12px Arial,sans-serif;transition:.2s}.btn:hover{background:#b18c64;color:#090909}.secondary{display:block;margin:25px auto 0;color:#b6a594;font:12px Arial,sans-serif;text-decoration:none}footer{text-align:center;border-top:1px solid #28201c;padding:25px;color:#998b7e;font:11px Arial,sans-serif;letter-spacing:.1em}
 @media(max-width:650px){nav{align-items:flex-start;flex-direction:column}.navlinks{gap:13px}.panel{padding:45px 20px}}
 .contest-image{display:block;width:100%;height:auto;border:1px solid #50352c;margin:0 auto 24px}.giveaway-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}.giveaway-grid .contest-image{margin:0}.contest-rules{text-align:left;line-height:1.65;padding-left:1.5em}.contest-rules li+li{margin-top:12px}.contest-rules a{color:#efd3a6}.contest-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.contest-actions .btn{letter-spacing:.03em}.panel[hidden]{display:none}@media(max-width:650px){.giveaway-grid{grid-template-columns:1fr}.giveaway-grid .contest-image{max-width:380px;margin:auto}}
-main{gap:36px}.fast-track{max-width:950px}.fast-track h1{font-size:clamp(28px,5vw,47px)}.fast-track [hidden]{display:none}.fast-track .contest-rules{font-size:17px;color:#e8dbca}.fast-track .contest-actions{margin-top:24px}.fast-track .contest-image{max-width:420px}.fast-track .secondary{line-height:1.55}.fast-track .stamp{margin:14px 0 25px}</style></head><body>
+main{gap:36px}.fast-track{max-width:950px}.fast-track h1{font-size:clamp(28px,5vw,47px)}.fast-track [hidden]{display:none}.fast-track .contest-rules{font-size:17px;color:#e8dbca}.fast-track .contest-actions{margin-top:24px}.fast-track .contest-image{max-width:420px}.fast-track .secondary{line-height:1.55}.fast-track .stamp{margin:14px 0 25px}</style><script>
+/* Aggregate visible page loads only. No cookies, identifiers, URL or referrer. */
+(function () {
+  if (window.top !== window || !['crimebite.gr','www.crimebite.gr'].includes(location.hostname)) return;
+  function countVisiblePage() {
+    if (document.visibilityState !== 'visible') return;
+    document.removeEventListener('visibilitychange', countVisiblePage);
+    try {
+      fetch('https://script.google.com/macros/s/AKfycbxwmu-uHqjJ7CYjXHg5MsIEL-dRmAEKzrXICn3mklRRfEZSINAk4dMKSeruKA_68juS/exec', {
+        method: 'POST', mode: 'no-cors', credentials: 'omit', referrerPolicy: 'no-referrer',
+        redirect: 'manual', keepalive: true, body: 'contests'
+      }).catch(function () {});
+    } catch (ignored) {}
+  }
+  document.addEventListener('visibilitychange', countVisiblePage);
+  countVisiblePage();
+})();
+</script>
+</head><body>
 <nav aria-label="Κύρια πλοήγηση"><a class="brand" href="index.html">CRIME BITE</a><div class="navlinks"><a href="index.html">Αρχική</a><a href="private-events.html">Ιδιωτικές βραδιές</a><a href="contests.html" aria-current="page">Διαγωνισμοί &amp; Προσφορές</a></div></nav>
 <main>
 <section class="panel" id="case-0001" aria-labelledby="case-0001-title">
