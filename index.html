@@ -1261,13 +1261,25 @@
   function countVisiblePage() {
     if (document.visibilityState !== 'visible') return;
     document.removeEventListener('visibilitychange', countVisiblePage);
+    recordCount('home');
+  }
+  function recordCount(code) {
     try {
       fetch('https://script.google.com/macros/s/AKfycbxwmu-uHqjJ7CYjXHg5MsIEL-dRmAEKzrXICn3mklRRfEZSINAk4dMKSeruKA_68juS/exec', {
         method: 'POST', mode: 'no-cors', credentials: 'omit', referrerPolicy: 'no-referrer',
-        keepalive: true, body: 'home'
+        keepalive: true, body: code
       }).catch(function () {});
     } catch (ignored) {}
   }
+  function countTicketClick(event) {
+    if (!event.isTrusted || (event.type === 'auxclick' && event.button !== 1)) return;
+    const link = event.target.closest && event.target.closest('a[href]');
+    if (!link || link.origin !== 'https://www.more.com' ||
+        link.pathname !== '/gr-el/tickets/happenings/crime-bite-o-mauros-kathreftis/') return;
+    recordCount('more_click');
+  }
+  document.addEventListener('click', countTicketClick, {capture:true, passive:true});
+  document.addEventListener('auxclick', countTicketClick, {capture:true, passive:true});
   document.addEventListener('visibilitychange', countVisiblePage);
   countVisiblePage();
 })();
