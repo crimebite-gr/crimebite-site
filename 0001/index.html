@@ -12,7 +12,7 @@ strong{font:normal clamp(78px,9vw,126px)/1.1 Georgia;color:#e5c28c;letter-spacin
 p{font-size:clamp(17px,1.55vw,24px);line-height:1.5;margin:20px 0 32px}aside{letter-spacing:1.2px}dl{display:flex;gap:18px;margin:12px 0 0;width:fit-content}div{display:flex;flex-direction:column-reverse;align-items:center}dd{margin:0;color:#faece1;font-size:36px;font-variant-numeric:tabular-nums}dt{font-size:10px;letter-spacing:1px}
 footer{border:0;border-top:1px solid #e8c69b42;letter-spacing:1px;font-size:11px}button{background:#e5c28c;color:#190d0c;padding:12px 18px;font:bold 16px Arial;border:0;border-radius:4px;cursor:pointer;margin-top:12px}
 @media(max-width:820px){body:before{background:linear-gradient(0deg,#0e090b 12%,#0e090bf2 31%,#0e090b38 64%,#0e090b8a 97%),var(--cover) center -6vw/100% auto no-repeat}main{margin:auto 6vw 0;padding:clamp(130px,40vw,280px) 0 24px}header{padding:14px 0}b{font-size:16px}small,aside{font-size:10px;letter-spacing:1px}footer{font-size:10px;flex-wrap:wrap;padding:14px 0}strong{font-size:70px;margin:4px 0}p{font-size:16px;margin:15px 0 22px}dl{gap:16px}dd{font-size:30px}h1{font-size:clamp(32px,8.5vw,50px)}}
-</style>
+footer{flex-wrap:wrap}footer .cbhome{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 15px;border:1px solid #dfbc8680;color:#efd09b;font:12px/1.5 Arial,sans-serif;letter-spacing:.5px;text-decoration:none;background:#160e0955}footer .cbhome:hover,footer .cbhome:focus-visible{background:#dfbc8626;color:#fff0d4}@media(max-width:850px){footer .cbhome{order:-1;margin:0 auto 8px}footer{justify-content:center}footer .cbhome+span{flex-basis:100%;text-align:center}}</style>
 <header><b>CRIME <i>BITE</i></b><small>001 / 2027</small></header>
 <main><small>ΚΗΦΙΣΙΑ · 1 ΙΑΝΟΥΑΡΙΟΥ 2027</small><strong>00:01</strong>
 <h1>Το πρώτο έγκλημα<br>της χρονιάς</h1>
@@ -20,7 +20,7 @@ footer{border:0;border-top:1px solid #e8c69b42;letter-spacing:1px;font-size:11px
 <aside id="status" role="status">Η έρευνα ανοίγει την 1η Ιανουαρίου στις 00:01, ώρα Ελλάδας.</aside>
 <dl hidden id="timer" aria-label="Αντίστροφη μέτρηση" style="display:none"><div><dt>ΗΜΕΡΕΣ</dt><dd>00</dd></div><div><dt>ΩΡΕΣ</dt><dd>00</dd></div><div><dt>ΛΕΠΤΑ</dt><dd>00</dd></div><div><dt>ΔΕΥΤ.</dt><dd>00</dd></div></dl>
 <button hidden id="reload" type="button">Ανανέωση σελίδας</button></main>
-<footer><span>© 2027 CRIME BITE</span><span>ΔΩΡΕΑΝ ΔΙΑΔΙΚΤΥΑΚΗ ΕΜΠΕΙΡΙΑ</span></footer>
+<footer><a class="cbhome" href="https://crimebite.gr/" target="_blank" rel="noopener noreferrer" aria-label="Ανακάλυψε το CRIME BITE (νέα καρτέλα)">Ανακάλυψε το CRIME BITE ↗</a><span>© 2027 CRIME BITE</span><span>ΔΩΡΕΑΝ ΔΙΑΔΙΚΤΥΑΚΗ ΕΜΠΕΙΡΙΑ</span></footer>
 <script>
 (()=>{
 const start=Date.parse('2027-01-01T00:01:00+02:00'),end=Date.parse('2027-01-08T00:00:00+02:00'),out=document.getElementById('status'),timer=document.getElementById('timer'),reload=document.getElementById('reload');
